@@ -146,19 +146,21 @@
         ]
       }
     ],
-    "Stop": [
+    "PreCompact": [
       {
         "hooks": [
           {
             "type": "command",
             "command": "node",
             "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/atlas-guard.js"
+              "${CLAUDE_PLUGIN_ROOT}/hooks/atlas-precompact.js"
             ],
-            "timeout": 5
+            "timeout": 10
           }
         ]
-      },
+      }
+    ],
+    "Stop": [
       {
         "hooks": [
           {
@@ -180,20 +182,6 @@
               "${CLAUDE_PLUGIN_ROOT}/hooks/atlas-auto.js"
             ],
             "timeout": 5
-          }
-        ]
-      }
-    ],
-    "PreCompact": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "node",
-            "args": [
-              "${CLAUDE_PLUGIN_ROOT}/hooks/atlas-precompact.js"
-            ],
-            "timeout": 10
           }
         ]
       }
