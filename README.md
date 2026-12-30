@@ -51,4 +51,4 @@ Everything that can be attached from outside, with its advantages and disadvanta
 
 ---
 
-MIT licence. The bench behind every figure is in [ATLAS](https://github.com/Z0CC0/ATLAS).
+[PolyForm Noncommercial 1.0.0 with additional terms](LICENSE): free to use, fork and change for noncommercial purposes, credit to Z0CC0 is required, and it may not be sold. Versions up to 0.1.4 stay under MIT. The bench behind every figure is in [ATLAS](https://github.com/Z0CC0/ATLAS).
